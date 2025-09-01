@@ -1,14 +1,15 @@
-[gd_scene load_steps=23 format=4 uid="uid://dmlhdnvr36beb"]
+[gd_scene load_steps=24 format=4 uid="uid://dmlhdnvr36beb"]
 
 [ext_resource type="PackedScene" uid="uid://1qq3pl27fywf" path="res://PlayerScript/player.tscn" id="1_803i5"]
-[ext_resource type="Texture2D" uid="uid://du6t1kobl0vcs" path="res://tile sets/fora da escola/piso/calçada2.png" id="1_wilhg"]
-[ext_resource type="Texture2D" uid="uid://dghikj1qcgaw5" path="res://tile sets/fora da escola/piso/calçada1.png" id="2_8f16m"]
+[ext_resource type="Texture2D" uid="uid://du6t1kobl0vcs" path="res://tile sets/fora da escola/piso/cal├ºada2.png" id="1_wilhg"]
+[ext_resource type="Texture2D" uid="uid://dghikj1qcgaw5" path="res://tile sets/fora da escola/piso/cal├ºada1.png" id="2_8f16m"]
 [ext_resource type="PackedScene" uid="uid://cuib7iy0mol52" path="res://passarcena/transition.tscn" id="2_rf8k7"]
 [ext_resource type="Texture2D" uid="uid://b6kf1eqkakcv8" path="res://tile sets/fora da escola/grades/grade lada do fora.png" id="3_qfclf"]
 [ext_resource type="Texture2D" uid="uid://dhb3nypepvvni" path="res://tile sets/fora da escola/piso/alfalto1-pixilart.png" id="3_xf8wi"]
 [ext_resource type="Texture2D" uid="uid://v38o1rhnho0h" path="res://tile sets/fora da escola/piso/alfalto1.png" id="4_q127d"]
 [ext_resource type="Texture2D" uid="uid://cc3hqcqpt6fvx" path="res://tile sets/fora da escola/grama/pixilart-drawing (27).png" id="8_q127d"]
 [ext_resource type="Texture2D" uid="uid://c33rfwg5y4ehd" path="res://tile sets/fora da escola/cercas/cerca-pixilart.png" id="8_xf8wi"]
+[ext_resource type="PackedScene" uid="uid://cficuy7h14a" path="res://passarcena/final.tscn" id="10_ya30y"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0xhvo"]
 texture = ExtResource("8_q127d")
@@ -130,3 +131,6 @@ shape = SubResource("RectangleShape2D_q127d")
 [node name="baixo" type="CollisionShape2D" parent="bordas"]
 position = Vector2(576, 147)
 shape = SubResource("RectangleShape2D_ya30y")
+
+[node name="Final" parent="." instance=ExtResource("10_ya30y")]
+position = Vector2(-4, 51)

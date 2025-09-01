@@ -1,0 +1,111 @@
+[gd_scene load_steps=14 format=3 uid="uid://iqj7rc631tej"]
+
+[ext_resource type="Script" uid="uid://debxvi10mj54g" path="res://meire/meire.gd" id="1_l42q1"]
+[ext_resource type="Texture2D" uid="uid://4lfl10ynvhhl" path="res://PlayerSprites/16x16 Run Cycle-Sheet.png" id="2_3y4x4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l42q1"]
+atlas = ExtResource("2_3y4x4")
+region = Rect2(60, 60, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3y4x4"]
+atlas = ExtResource("2_3y4x4")
+region = Rect2(40, 60, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1cuey"]
+atlas = ExtResource("2_3y4x4")
+region = Rect2(100, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21rol"]
+atlas = ExtResource("2_3y4x4")
+region = Rect2(80, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_um23k"]
+atlas = ExtResource("2_3y4x4")
+region = Rect2(60, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jwlc5"]
+atlas = ExtResource("2_3y4x4")
+region = Rect2(40, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qgmfk"]
+atlas = ExtResource("2_3y4x4")
+region = Rect2(20, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fry2g"]
+atlas = ExtResource("2_3y4x4")
+region = Rect2(0, 40, 20, 20)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_10ljg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l42q1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3y4x4")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1cuey")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21rol")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_um23k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jwlc5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qgmfk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fry2g")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s1loy"]
+size = Vector2(8, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l42q1"]
+size = Vector2(15, 20)
+
+[node name="Meire" type="CharacterBody2D"]
+script = ExtResource("1_l42q1")
+
+[node name="idle" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+texture_repeat = 2
+sprite_frames = SubResource("SpriteFrames_10ljg")
+animation = &"idle"
+autoplay = "run"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_s1loy")
+
+[node name="morte" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="morte"]
+position = Vector2(0.5, 1)
+shape = SubResource("RectangleShape2D_l42q1")
+
+[node name="end_timer" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true
+
+[node name="attack_colldown" type="Timer" parent="."]
+wait_time = 3.0
+autostart = true
+
+[connection signal="body_entered" from="morte" to="." method="_on_morte_body_entered"]
+[connection signal="timeout" from="end_timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="attack_colldown" to="." method="_on_attack_colldown_timeout"]

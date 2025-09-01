@@ -79,4 +79,11 @@ position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_i7q34")
 
 [node name="Camera" type="Camera2D" parent="."]
-zoom = Vector2(6.96, 6.96)
+zoom = Vector2(4.28, 4.28)
+limit_left = 0
+limit_top = 0
+limit_right = 1152
+limit_bottom = 648
+limit_smoothed = true
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true

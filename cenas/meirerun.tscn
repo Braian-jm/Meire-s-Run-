@@ -1,4 +1,4 @@
-[gd_scene load_steps=89 format=4 uid="uid://p3et4w5amkc2"]
+[gd_scene load_steps=90 format=4 uid="uid://p3et4w5amkc2"]
 
 [ext_resource type="PackedScene" uid="uid://cuib7iy0mol52" path="res://passarcena/transition.tscn" id="1_jy76q"]
 [ext_resource type="Texture2D" uid="uid://wbumi2ix3bh" path="res://tile sets/corredor escolar/piso/piso-pixilart (1).png" id="2_benxq"]
@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://b5gm24afyibav" path="res://tile sets/corredor escolar/colunas/pixilart-drawing (15).png" id="21_ujw6x"]
 [ext_resource type="Texture2D" uid="uid://ddhwvkd7vc1ss" path="res://tile sets/corredor escolar/cerca/pilar-pixilart.png" id="22_vmyej"]
 [ext_resource type="PackedScene" uid="uid://bug5w4n1oixof" path="res://passarcena/porta.tscn" id="23_benxq"]
+[ext_resource type="PackedScene" uid="uid://iqj7rc631tej" path="res://meire/Meire.tscn" id="23_sgt7k"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_quni6"]
 texture = ExtResource("2_benxq")
@@ -743,7 +744,10 @@ position = Vector2(-397, 34)
 shape = SubResource("RectangleShape2D_r5ni5")
 
 [node name="player" parent="." instance=ExtResource("19_jy76q")]
-position = Vector2(1235, 112)
+position = Vector2(1235, 111)
+
+[node name="Meire" parent="." instance=ExtResource("23_sgt7k")]
+position = Vector2(1255, 110)
 
 [node name="colunas" type="TileMapLayer" parent="."]
 texture_filter = 1
@@ -766,7 +770,7 @@ position = Vector2(576, 4)
 shape = SubResource("RectangleShape2D_fkeaw")
 
 [node name="porta" parent="." instance=ExtResource("23_benxq")]
-position = Vector2(-130, -184)
+position = Vector2(-49, -188)
 
 [node name="transition" parent="." instance=ExtResource("1_jy76q")]
 

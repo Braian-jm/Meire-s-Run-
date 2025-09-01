@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="meire run"
+run/main_scene="uid://p3et4w5amkc2"
 config/features=PackedStringArray("4.4", "Forward Plus")
 
 [autoload]
 
 Global="*res://singleton/global.gd"
+
+[global_group]
+
+player=""
