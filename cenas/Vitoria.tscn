@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://fvi0ukj3xpw8"]
+
+[ext_resource type="Texture2D" uid="uid://cghec151y3ba2" path="res://cenas/images.jpg" id="1_8b67g"]
+
+[node name="Vitoria" type="Sprite2D"]
+position = Vector2(577.75, 322.75)
+scale = Vector2(3.96048, 3.72543)
+texture = ExtResource("1_8b67g")

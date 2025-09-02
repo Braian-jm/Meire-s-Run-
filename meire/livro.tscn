@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://dtfgx7kgtrmih"]
+
+[ext_resource type="Script" uid="uid://dfa6s8togl1nl" path="res://meire/livro.gd" id="1_apuey"]
+[ext_resource type="Texture2D" uid="uid://c2l76u4ecdwrf" path="res://meire/1-ed3d541f.png" id="2_xlju2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_apuey"]
+size = Vector2(64, 20)
+
+[node name="Livro" type="Node2D"]
+script = ExtResource("1_apuey")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(2, -1)
+scale = Vector2(0.0756757, 0.0716216)
+texture = ExtResource("2_xlju2")
+
+[node name="dano" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="dano"]
+position = Vector2(1, 0)
+shape = SubResource("RectangleShape2D_apuey")
+
+[connection signal="body_entered" from="dano" to="." method="_on_dano_body_entered"]

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://cficuy7h14a"]
+
+[ext_resource type="Script" uid="uid://ctwwgutp4sqbm" path="res://passarcena/final.gd" id="1_yq4fu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aehmy"]
+size = Vector2(25, 659)
+
+[node name="Final" type="Area2D"]
+script = ExtResource("1_yq4fu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_aehmy")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

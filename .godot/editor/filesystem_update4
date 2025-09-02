@@ -1,0 +1,12 @@
+res://meire/livro.gd
+res://PlayerScript/player.tscn
+res://passarcena/meire run.gdshader
+res://cenas/meirerun.tscn
+res://meire/Meire.tscn
+res://cenas/fora_da_escola.tscn
+res://passarcena/porta.tscn
+res://passarcena/final.tscn
+res://cenas/Vitoria.tscn
+res://meire/livro.tscn
+res://PlayerScript/player.gd
+res://meire/meire.gd

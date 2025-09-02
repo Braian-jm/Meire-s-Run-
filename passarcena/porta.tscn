@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bug5w4n1oixof"]
+
+[ext_resource type="Script" uid="uid://vctkkniv8ba8" path="res://passarcena/porta.gd" id="1_6fi5p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8gq2x"]
+size = Vector2(20, 661)
+
+[node name="porta" type="Area2D"]
+script = ExtResource("1_6fi5p")
+
+[node name="colisao" type="CollisionShape2D" parent="."]
+position = Vector2(0, 320.5)
+shape = SubResource("RectangleShape2D_8gq2x")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

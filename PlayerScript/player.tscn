@@ -1,0 +1,89 @@
+[gd_scene load_steps=12 format=3 uid="uid://1qq3pl27fywf"]
+
+[ext_resource type="Script" uid="uid://bfkatpfs4srna" path="res://PlayerScript/player.gd" id="1_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://bht2dtkd2fg4c" path="res://PlayerSprites/sombra.png" id="2_hqtel"]
+[ext_resource type="Texture2D" uid="uid://4lfl10ynvhhl" path="res://PlayerSprites/16x16 Run Cycle-Sheet.png" id="3_sweqy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxhyb"]
+atlas = ExtResource("3_sweqy")
+region = Rect2(100, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_quni6"]
+atlas = ExtResource("3_sweqy")
+region = Rect2(80, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5as5s"]
+atlas = ExtResource("3_sweqy")
+region = Rect2(60, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g1uga"]
+atlas = ExtResource("3_sweqy")
+region = Rect2(40, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fkeaw"]
+atlas = ExtResource("3_sweqy")
+region = Rect2(20, 40, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5us5d"]
+atlas = ExtResource("3_sweqy")
+region = Rect2(0, 40, 20, 20)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b6oys"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wxhyb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_quni6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5as5s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g1uga")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fkeaw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5us5d")
+}],
+"loop": true,
+"name": &"RUN",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i7q34"]
+size = Vector2(10, 17)
+
+[node name="player" type="CharacterBody2D" groups=["player"]]
+script = ExtResource("1_i3pqv")
+
+[node name="sombra" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-11.915, 43.525)
+scale = Vector2(1.285, 1.285)
+texture = ExtResource("2_hqtel")
+
+[node name="PlayerRUN" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(1, -1)
+sprite_frames = SubResource("SpriteFrames_b6oys")
+animation = &"RUN"
+autoplay = "RUN"
+frame_progress = 0.92382
+
+[node name="colisao" type="CollisionShape2D" parent="."]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_i7q34")
+
+[node name="Camera" type="Camera2D" parent="."]
+zoom = Vector2(4.28, 4.28)
+limit_left = 0
+limit_top = 0
+limit_right = 1152
+limit_bottom = 648
+limit_smoothed = true
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true

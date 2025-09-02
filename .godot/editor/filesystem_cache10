@@ -1,0 +1,70 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1756734430
+::res://cenas/::1756734367
+fora_da_escola.tscn::PackedScene::8024667422416913189::1756734366::0::1::::<><><>0<>0<><>::uid://1qq3pl27fywf::::res://PlayerScript/player.tscn<>uid://du6t1kobl0vcs::::res://tile sets/fora da escola/piso/cal├ºada2.png<>uid://dghikj1qcgaw5::::res://tile sets/fora da escola/piso/cal├ºada1.png<>uid://cuib7iy0mol52::::res://passarcena/transition.tscn<>uid://b6kf1eqkakcv8::::res://tile sets/fora da escola/grades/grade lada do fora.png<>uid://dhb3nypepvvni::::res://tile sets/fora da escola/piso/alfalto1-pixilart.png<>uid://v38o1rhnho0h::::res://tile sets/fora da escola/piso/alfalto1.png<>uid://cc3hqcqpt6fvx::::res://tile sets/fora da escola/grama/pixilart-drawing (27).png<>uid://c33rfwg5y4ehd::::res://tile sets/fora da escola/cercas/cerca-pixilart.png<>uid://cficuy7h14a::::res://passarcena/final.tscn
+images.jpg::CompressedTexture2D/CompressedTexture2D::5208672926217421503::1756732660::1756732660::1::::<><><>0<>0<>785033ca9bb34416d17042dd6d390f0f<>res://.godot/imported/images.jpg-6c9d6c76a4c5d33c64e2a157b6f262b3.ctex::
+meirerun.tscn::PackedScene::1110913588265815719::1756734366::0::1::::<><><>0<>0<><>::uid://cuib7iy0mol52::::res://passarcena/transition.tscn<>uid://wbumi2ix3bh::::res://tile sets/corredor escolar/piso/piso-pixilart (1).png<>uid://dtl1shokpbgkt::::res://tile sets/corredor escolar/parede/armario-pixilart (1).png<>uid://dqtrjgwttpqwo::::res://tile sets/corredor escolar/parede/parede-com-porta-pixilart.png<>uid://hk50sx4nv7d2::::res://tile sets/corredor escolar/parede/parede-pixilart.png<>uid://e0fwtfcxb0x5::::res://tile sets/corredor escolar/armario/armario-pixilart.png<>uid://bht2dtkd2fg4c::::res://PlayerSprites/sombra.png<>uid://jv8pr2b077i::::res://ObstaculosSprites/maithe1.png<>uid://c108jkn1tjhfc::::res://ObstaculosSprites/maithe2.png<>uid://cplubcgxe2o85::::res://ObstaculosSprites/sombra2.png<>uid://cx15ate64cx4m::::res://ObstaculosSprites/braian1.png<>uid://cfhtryxoh8eok::::res://ObstaculosSprites/braian2.png<>uid://bgji555juqet8::::res://ObstaculosSprites/diogo2.png<>uid://chc75m74no4r2::::res://ObstaculosSprites/diogo1.png<>uid://b55noc1xvys55::::res://ObstaculosSprites/lucas1.png<>uid://d0pjm4ulag3wb::::res://ObstaculosSprites/lucas2.png<>uid://40jlbxbq2ayy::::res://ObstaculosSprites/nicolas1.png<>uid://b02fxr7xkedal::::res://ObstaculosSprites/nicolas2.png<>uid://1qq3pl27fywf::::res://PlayerScript/player.tscn<>uid://b5gm24afyibav::::res://tile sets/corredor escolar/colunas/pixilart-drawing (15).png<>uid://ddhwvkd7vc1ss::::res://tile sets/corredor escolar/cerca/pilar-pixilart.png<>uid://bug5w4n1oixof::::res://passarcena/porta.tscn<>uid://iqj7rc631tej::::res://meire/Meire.tscn
+Vitoria.tscn::PackedScene::394827598177476705::1756734367::0::1::::<><><>0<>0<><>::uid://cghec151y3ba2::::res://cenas/images.jpg
+::res://meire/::1756734367
+1-ed3d541f.png::CompressedTexture2D/CompressedTexture2D::6692647699738201879::1756733305::1756733306::1::::<><><>0<>0<>638a24439d3a8fa21b67953c7b6df981<>res://.godot/imported/1-ed3d541f.png-af15ab1a3d7b0b17f4105f07c61fefb1.ctex::
+livro.gd::GDScript::7512122403601929061::1756734201::0::1::::<>Node2D<><>0<>0<><>::
+livro.tscn::PackedScene::8503579040682562751::1756734367::0::1::::<><><>0<>0<><>::uid://dfa6s8togl1nl::::res://meire/livro.gd<>uid://c2l76u4ecdwrf::::res://meire/1-ed3d541f.png
+meire.gd::GDScript::7443516257395150976::1756734085::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Meire.tscn::PackedScene::595145288942591181::1756734366::0::1::::<><><>0<>0<><>::uid://debxvi10mj54g::::res://meire/meire.gd<>uid://4lfl10ynvhhl::::res://PlayerSprites/16x16 Run Cycle-Sheet.png
+::res://ObstaculosSprites/::1756726152
+braian1.png::CompressedTexture2D/CompressedTexture2D::6442681108019723522::1756725548::1756726152::1::::<><><>0<>0<>d9620f522c85b18f6a19dfd08272718a<>res://.godot/imported/braian1.png-5a6f91f8feead75623d56e48e76a07de.ctex::
+braian2.png::CompressedTexture2D/CompressedTexture2D::5139421507951385966::1756725548::1756726152::1::::<><><>0<>0<>3c44fb1fb66f3fe8a23e19c16541a59d<>res://.godot/imported/braian2.png-f1f4461313041ca6c1af60df0d8f2030.ctex::
+diogo1.png::CompressedTexture2D/CompressedTexture2D::5270289226995749169::1756725548::1756726152::1::::<><><>0<>0<>fb3adacbd206f7638b18e3c61548575a<>res://.godot/imported/diogo1.png-6b7e8dc6c2a819f3feb07f3e64a54443.ctex::
+diogo2.png::CompressedTexture2D/CompressedTexture2D::2826674077548028439::1756725548::1756726152::1::::<><><>0<>0<>a023c3f06249d920b7f2f6df57219cbb<>res://.godot/imported/diogo2.png-10f8f80da0a7bcce99a1e5e7ceca294f.ctex::
+lucas1.png::CompressedTexture2D/CompressedTexture2D::4554831793762156498::1756725548::1756726152::1::::<><><>0<>0<>eb2e4ddba858a8b7e51a60f7325189cb<>res://.godot/imported/lucas1.png-32ae4a3e766483250774553c0fc1669b.ctex::
+lucas2.png::CompressedTexture2D/CompressedTexture2D::8945518245376067437::1756725548::1756726152::1::::<><><>0<>0<>00234a88a8acf4cd6bf2f1854fc0e97b<>res://.godot/imported/lucas2.png-b5f6c99826c0c1de57507ad4a702dce9.ctex::
+maithe1.png::CompressedTexture2D/CompressedTexture2D::19914203174536000::1756725548::1756726152::1::::<><><>0<>0<>6858a106651795b0cc1b1f9cc1b6cac2<>res://.godot/imported/maithe1.png-67d547a954122e0fa075a20fe594fbfc.ctex::
+maithe2.png::CompressedTexture2D/CompressedTexture2D::6651381025256008128::1756725548::1756726152::1::::<><><>0<>0<>790963719d11a49f4ff20bdcc1572198<>res://.godot/imported/maithe2.png-16b17348c6fd7ca4bf48ca27e761ecba.ctex::
+nicolas1.png::CompressedTexture2D/CompressedTexture2D::2087652094144016128::1756725548::1756726152::1::::<><><>0<>0<>65b99eed5e88ab2833650aaec12ea6c3<>res://.godot/imported/nicolas1.png-3207632e8caec573b6d8d4cb076b7be2.ctex::
+nicolas2.png::CompressedTexture2D/CompressedTexture2D::4197225575616402103::1756725548::1756726151::1::::<><><>0<>0<>520a1edbfa0faae1e417f16e3e52e34c<>res://.godot/imported/nicolas2.png-2da642c18102c4660ffa1b203d2169ae.ctex::
+sombra2.png::CompressedTexture2D/CompressedTexture2D::5849598418267545008::1756725548::1756726151::1::::<><><>0<>0<>18ca25fdee5131a2521edf3e884bf433<>res://.godot/imported/sombra2.png-8cf83185f704e07098e23c2b2eebb6da.ctex::
+::res://passarcena/::1756734412
+final.gd::GDScript::6153193276241721966::1756732761::0::1::::<>Area2D<><>0<>0<><>::
+final.tscn::PackedScene::4446763899498746::1756734367::0::1::::<><><>0<>0<><>::uid://ctwwgutp4sqbm::::res://passarcena/final.gd
+meire run.gdshader::Shader::3389558588044271461::1756734412::0::1::::<><><>0<>0<><>::
+porta.gd::GDScript/GDScript::1479266498417214909::1756725548::0::1::::<>Area2D<><>0<>0<><>::
+porta.tscn::PackedScene::3804446164686991837::1756734367::0::1::::<><><>0<>0<><>::uid://vctkkniv8ba8::::res://passarcena/porta.gd
+transition.tscn::PackedScene/PackedScene::6193251582991643923::1756725548::0::1::::<><><>0<>0<><>::uid://boj6sge2pajdl::::res://passarcena/meire run.gdshader
+::res://PlayerScript/::1756734366
+player.gd::GDScript/GDScript::2758043405939646942::1756728675::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::1858962258880243865::1756734366::0::1::::<><><>0<>0<><>::uid://bfkatpfs4srna::::res://PlayerScript/player.gd<>uid://bht2dtkd2fg4c::::res://PlayerSprites/sombra.png<>uid://4lfl10ynvhhl::::res://PlayerSprites/16x16 Run Cycle-Sheet.png
+::res://PlayerSprites/::1756726152
+16x16 Run Cycle-Sheet.png::CompressedTexture2D/CompressedTexture2D::2058509254830253261::1756725548::1756726151::1::::<><><>0<>0<>b1c1f5c5921f76afba3b76712165c4d8<>res://.godot/imported/16x16 Run Cycle-Sheet.png-4b386409867123be016f5eb5475b73e4.ctex::
+sombra.png::CompressedTexture2D/CompressedTexture2D::2918611496237161388::1756725548::1756726151::1::::<><><>0<>0<>329181d5370a1686e1b39f6a3074ca03<>res://.godot/imported/sombra.png-7c37275dee9e2b4200fef4984a2740e2.ctex::
+::res://tile sets/::1756725548
+::res://tile sets/corredor escolar/::1756725548
+::res://tile sets/corredor escolar/armario/::1756726151
+armario-pixilart.png::CompressedTexture2D/CompressedTexture2D::332708696622714376::1756725548::1756726151::1::::<><><>0<>0<>1fd6bdbc116112881852e11550fc172c<>res://.godot/imported/armario-pixilart.png-8b282d5de36759eba901d24f94035998.ctex::
+::res://tile sets/corredor escolar/cerca/::1756726151
+pilar-pixilart.png::CompressedTexture2D/CompressedTexture2D::7385653033134704382::1756725548::1756726151::1::::<><><>0<>0<>7b295da384038a86432e614fdc2e7a1b<>res://.godot/imported/pilar-pixilart.png-153a264d8a86f3fb923ae21a13c4c8fa.ctex::
+::res://tile sets/corredor escolar/colunas/::1756726151
+pixilart-drawing (6).png::CompressedTexture2D/CompressedTexture2D::8573112731359744899::1756725548::1756726151::1::::<><><>0<>0<>5b57473f0cf2ec0715ffc3669f7e483e<>res://.godot/imported/pixilart-drawing (6).png-3cc7fcac089e1a52b455254f76e13f38.ctex::
+pixilart-drawing (15).png::CompressedTexture2D/CompressedTexture2D::4505250603143779961::1756725548::1756726151::1::::<><><>0<>0<>a7fc62a211e320027061595e9e8f6732<>res://.godot/imported/pixilart-drawing (15).png-5fa2adf86ba18e4238e39b3579f7a469.ctex::
+::res://tile sets/corredor escolar/parede/::1756726151
+armario-pixilart (1).png::CompressedTexture2D/CompressedTexture2D::8517169411363950903::1756725548::1756726151::1::::<><><>0<>0<>fb9e9a358cd4ba4561974b13c352b535<>res://.godot/imported/armario-pixilart (1).png-923da7eff37395523f61bb062b4be9ee.ctex::
+parede-com-porta-pixilart.png::CompressedTexture2D/CompressedTexture2D::8322555337652201282::1756725548::1756726151::1::::<><><>0<>0<>9b5c8d1fe1c66e2dc9ce00e7ad9cbd60<>res://.godot/imported/parede-com-porta-pixilart.png-7c39771ae75762fe9c15aec6d26c5a72.ctex::
+parede-pixilart.png::CompressedTexture2D/CompressedTexture2D::513832819924107097::1756725548::1756726151::1::::<><><>0<>0<>98b08989468e3a9bd09e38b9c8458202<>res://.godot/imported/parede-pixilart.png-b92c01e22ef3ac9a3f625ba409e18ddd.ctex::
+::res://tile sets/corredor escolar/piso/::1756726151
+piso-pixilart (1).png::CompressedTexture2D/CompressedTexture2D::45513387337200049::1756725548::1756726151::1::::<><><>0<>0<>65c6119d6c997d1e7f1a80143ef455ff<>res://.godot/imported/piso-pixilart (1).png-7e7514c0b21f893575a9ce061f64fce5.ctex::
+::res://tile sets/fora da escola/::1756725548
+::res://tile sets/fora da escola/cercas/::1756726151
+cerca-pixilart.png::CompressedTexture2D/CompressedTexture2D::6796973850390146089::1756725548::1756726151::1::::<><><>0<>0<>e1bb593bdbb868d294cd0204dd47efca<>res://.godot/imported/cerca-pixilart.png-c8a65cd870fa8fb3bece55fc0c58a7b1.ctex::
+::res://tile sets/fora da escola/grades/::1756726151
+grade lada do fora.png::CompressedTexture2D/CompressedTexture2D::4583268864883083907::1756725548::1756726151::1::::<><><>0<>0<>81a01b60108a08e29b7a0180894abb1c<>res://.godot/imported/grade lada do fora.png-9f6ac9d3f07485de657d6d10cd7a3ad7.ctex::
+::res://tile sets/fora da escola/grama/::1756726151
+pixilart-drawing (27).png::CompressedTexture2D/CompressedTexture2D::4971475353899501821::1756725548::1756726151::1::::<><><>0<>0<>7933c2899d5b14a001bbaccb5e025aba<>res://.godot/imported/pixilart-drawing (27).png-7720cc9d6fa1c4c3f5b16fbfac768ee0.ctex::
+::res://tile sets/fora da escola/piso/::1756726151
+alfalto1-pixilart.png::CompressedTexture2D/CompressedTexture2D::7654372909352920814::1756725548::1756726151::1::::<><><>0<>0<>d41c99eade78718d0d2af54fe4dcc3c4<>res://.godot/imported/alfalto1-pixilart.png-44c1e84b2bae5273f2fd0e5dbf4a5293.ctex::
+alfalto1.png::CompressedTexture2D/CompressedTexture2D::1533798347592806969::1756725548::1756726151::1::::<><><>0<>0<>a48c90c7c1469f8136fcf3d1f4d0f4f6<>res://.godot/imported/alfalto1.png-f69405cd33490fe4c1bde8e2f645ded2.ctex::
+cal├ºada1.png::CompressedTexture2D/CompressedTexture2D::7595349864672038746::1756725548::1756726151::1::::<><><>0<>0<>0b2f446a086e916cd1c5b6931f53bce2<>res://.godot/imported/cal├ºada1.png-1cc612d4415fbff04accc4e06f623281.ctex::
+cal├ºada2.png::CompressedTexture2D/CompressedTexture2D::8628235234641799362::1756725548::1756726151::1::::<><><>0<>0<>8b4720ae4e3a9b1db103871450645566<>res://.godot/imported/cal├ºada2.png-4bf82e8e3c174d1ebc941a0e2cc32bce.ctex::
+::res://tile sets/fora da escola/setaAnimada/::1756726151
+seta-1-pixilart.png::CompressedTexture2D/CompressedTexture2D::2103815297368303273::1756725548::1756726151::1::::<><><>0<>0<>0844ae3dc6709dfedf84ca2175e6034c<>res://.godot/imported/seta-1-pixilart.png-86b5274c54c081657c81b2f9ee20fb97.ctex::
+seta-2-pixilart (1).png::CompressedTexture2D/CompressedTexture2D::5847126860586825009::1756725548::1756726151::1::::<><><>0<>0<>41d62dbc776f0d5eab474015e7cd8c46<>res://.godot/imported/seta-2-pixilart (1).png-bc1039544f759af27786a3c5868daf17.ctex::
+seta-2-pixilart (2).png::CompressedTexture2D/CompressedTexture2D::5747368013428463153::1756725548::1756726151::1::::<><><>0<>0<>cac4535eb6a7dafa21af3faccd945fca<>res://.godot/imported/seta-2-pixilart (2).png-46311fb4492d20b27842370f487f0f1b.ctex::
+seta-2-pixilart.png::CompressedTexture2D/CompressedTexture2D::3671855366235682612::1756725548::1756726151::1::::<><><>0<>0<>b91c8ae33e4d60baadee5b500789091d<>res://.godot/imported/seta-2-pixilart.png-aa03d445f33f773bae8b544d0cffba59.ctex::
