@@ -1,4 +1,14 @@
-Area2D
-Sprite2D
+TextureRect
+MarginContainer
+Button
+VBoxContainer
+Control
+AnimatedSprite2D
+AnimationPlayer
+MenuBar
+ColorRect
 CollisionShape2D
-CharacterBody2D
+CollisionPolygon2D
+Area2D
+Timer
+Sprite2D
